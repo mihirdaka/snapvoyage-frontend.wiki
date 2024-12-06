@@ -12,7 +12,7 @@
 ----
 ### Introduction and App Purpose
 
-The Photo-Based Travel Journal web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Pinterest Pins to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized travel stories with detailed captions and maps of where the photos were taken. Users can customize their travel journal, add descriptions, and visualize it all as an interactive webpage, making it an ideal tool for travellers who want to showcase their adventures without the hassle of manual organization.
+The SnapVoyage web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Pinterest Pins to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized  stories with detailed captions  of where the photos were taken. Users can  visualize their journal  as an interactive webpage, making it an ideal tool for pinterest user's who want to showcase their memories and pins without the hassle of manual organization.
 ----
 ## Description :
 ### Major Files (Frontend) : 
@@ -50,10 +50,10 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 ----
 ## Demo App Working
  
- The user will login into the app using his credentials and, using the pinterest api, will fetch the photos from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.Then,it will use the open AI api to create a description of each group and then create a collage showing all these collaged images and their descriptions.
+ The user will login into the app using  the pinterest authorized login option , The webapp will fetch the pins from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.The WebApp will then use the open AI api to create a description of each group.Finally these grouped images in the form of a collage will be displayed along with description to the user.Each collage will have an option to view all the images which are similar.The user can copy the the Story and use one/all of the photos , share them on social media along with the copied story as per theri own wish.
 ----
 ## GAE issues and Datastore
-### Datastore
+## Datastore
 Firebase 
 #### Setup 
 In order to use Firebase with node application the first things that needs to be done is install the firebace module using command<br>npm install firebase-admin<br><br>
@@ -68,6 +68,14 @@ This creates a reference to a Firestore document within the pins collection. The
 
 2. await pinRef.set(pin);<br>
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
+
+
+
+----
+### Datastore screenshots<br>
+ ![Screenshot 2024-12-06 123839](https://github.com/user-attachments/assets/c28eda98-daba-43b9-b409-729b5ef9bc62)<br>
+![Screenshot 2024-12-04 172026](https://github.com/user-attachments/assets/a679cd7a-7584-4f9f-b6a2-0410748e885b)
+
 ----
 ## GAE screenshots
 In this project we have deployed the backend and forntend on two different app engines for less complexity and optimization.
@@ -91,5 +99,7 @@ https://youtu.be/5673uL6_x2Y
 
 ![Screenshot 2024-12-03 004957](https://github.com/user-attachments/assets/8235ed59-ea13-46e2-80dc-5ed0824ba260)
 
+## Analytics Report
+[Analytics Report.pdf](https://github.com/user-attachments/files/18017601/Analytics.Report.pdf)
 
 
